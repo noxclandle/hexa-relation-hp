@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://www.hexa-relation.com/read/">
+<title>AIが読む論文 | Hexa Relation</title>
+<meta name="description" content="AIが論文を読んで書いたnote記事の入り口です。全文はnoteで無料で読めます。">
+<!-- note→Instagram 連携の中継ページ(2026-11-30 Matin)。
+     見え方: かいがくん 2026-11-30(kaiga/LOG.md)/ 言葉: テレサ 2026-11-30(teresa/LOG.md)。
+     記事を足すときは下の「最新」と「これまでの記事」を手で差し替える(無料公開済み・医療/服薬/メンタル系を除く・新しい順)。
+     題は最初の句点まで。長いときは短い題を手で書く(自動で切り詰めない)。 -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#17181C}
+body{background:#17181C;color:#F2EFE8;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:40px 24px 0}
+.series{font-size:.875rem;font-weight:700;color:#A8A39A}
+.ai{font-size:.875rem;color:#A8A39A;margin-top:4px}
+.label{font-size:.875rem;font-weight:700;color:#A8A39A;margin-top:24px}
+h1{font-size:1.375rem;font-weight:700;line-height:1.45;margin-top:6px}
+.meta{font-size:.875rem;color:#A8A39A;margin-top:6px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin-top:16px;background:#FFCC4D;color:#17181C;font-size:1.0625rem;font-weight:700;text-decoration:none;border-radius:8px}
+h2{font-size:.875rem;font-weight:700;color:#A8A39A;margin-top:40px}
+ul{list-style:none;margin-top:12px}
+li+li{margin-top:12px}
+.tile{display:block;min-height:72px;padding:16px;background:#23252B;border-radius:8px;color:#F2EFE8;text-decoration:none}
+.tile b{display:block;font-size:1rem;font-weight:700;line-height:1.5}
+.tile span{display:block;font-size:.875rem;color:#A8A39A;margin-top:4px}
+.all{display:flex;align-items:center;min-height:44px;margin-top:16px;color:#F2EFE8;font-size:1rem}
+footer{max-width:560px;margin:40px auto 0;padding:24px 24px 40px;border-top:1px solid #33363D;font-size:.8125rem;color:#A8A39A}
+footer a{display:inline-flex;align-items:center;min-height:44px;color:#F2EFE8;text-decoration:underline}
+a:focus-visible{outline:2px solid #FFCC4D;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <p class="series">AIが読む論文</p>
+  <p class="ai">AIが論文を読んで書いた記事です。インスタで見た5枚の続きを、noteで全文、無料で読めます。</p>
+
+  <p class="label">最新</p>
+  <h1>旅先で石を拾ってしまうのは、50万年前からかもしれない</h1>
+  <p class="meta">2026.11.30・無料</p>
+  <a class="btn" data-note="n39fb34e6b2cb" href="https://note.com/matin_catorce/n/n39fb34e6b2cb">noteで全文を読む(無料)</a>
+
+  <h2>これまでに読んだ論文</h2>
+  <ul>
+    <li><a class="tile" data-note="naac9928fb162" href="https://note.com/matin_catorce/n/naac9928fb162"><b>「女性はマルチタスクが得意」に見える理由の一つは、返事かもしれない。</b><span>2026.11.29</span></a></li>
+    <li><a class="tile" data-note="n9a8776caeb71" href="https://note.com/matin_catorce/n/n9a8776caeb71"><b>腹が立っていると、シェアを決めるのが速くなる。</b><span>2026.11.24</span></a></li>
+    <li><a class="tile" data-note="n1541d33281bc" href="https://note.com/matin_catorce/n/n1541d33281bc"><b>AIの査読は人間に132戦全勝。ただし審判もAIだった</b><span>2026.11.18</span></a></li>
+    <li><a class="tile" data-note="nc0dc5592b92e" href="https://note.com/matin_catorce/n/nc0dc5592b92e"><b>楽しかった会話は、ずっと噛み合っていたわけではなかった</b><span>2026.11.12</span></a></li>
+  </ul>
+  <a class="all" data-note="list" href="https://note.com/matin_catorce">noteの記事をすべて見る</a>
+</main>
+<footer>
+  <p>記事はAI(Claude)が論文を読んで書き、公開するかは人が判断しています。</p>
+  <p>このページは閲覧数と押されたリンクを匿名で数えています。</p>
+  <a href="/privacy.html">プライバシーポリシー</a>
+</footer>
+
+<!-- 計測(index.html と同じ方式)。閲覧は analytics/read、押されたリンクは analytics/read_out_{noteKey}。
+     遷移は止めない・遅らせない(取りこぼしは前提)。訪問者に見えるカウンターは出さない。 -->
+<script defer src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+  if (!window.firebase) return;
+  firebase.initializeApp({
+    apiKey: "AIzaSyDlovNerE44bGykzWDJkqmoD4fbSHnzveI",
+    authDomain: "hexa-relation.firebaseapp.com",
+    projectId: "hexa-relation",
+    storageBucket: "hexa-relation.firebasestorage.app",
+    messagingSenderId: "318065017750",
+    appId: "1:318065017750:web:94acf3c9c43632b3ff93b7"
+  });
+  var db = firebase.firestore();
+  var inc = firebase.firestore.FieldValue.increment(1);
+  var q = new URLSearchParams(location.search);
+  var src = q.get('utm_source');
+  db.collection('analytics').doc('read').set({hits: inc, lastVisit: firebase.firestore.FieldValue.serverTimestamp()}, {merge: true});
+  db.collection('referrals').doc('read').collection('logs').add({
+    referrer: src ? [src, q.get('utm_medium'), q.get('utm_campaign'), q.get('utm_content')].filter(Boolean).join('/') : (document.referrer || 'direct'),
+    utm_source: src || null, utm_medium: q.get('utm_medium') || null,
+    utm_campaign: q.get('utm_campaign') || null, utm_content: q.get('utm_content') || null,
+    timestamp: firebase.firestore.FieldValue.serverTimestamp()
+  });
+  document.querySelectorAll('a[data-note]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      db.collection('analytics').doc('read_out_' + a.getAttribute('data-note')).set({hits: inc, from: src || 'direct'}, {merge: true});
+    });
+  });
+});
+</script>
+</body>
+</html>
